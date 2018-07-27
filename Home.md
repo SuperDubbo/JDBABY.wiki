@@ -16,6 +16,9 @@
 [关于我](https://github.com/SuperDubbo/JDBABY/wiki/%E5%85%B3%E4%BA%8E%E6%88%91%EF%BC%88About-Me%EF%BC%89)
 
 
+[我的宝宝目前状态](https://github.com/SuperDubbo/JDBABY/wiki/%E6%88%91%E7%9A%84%E5%AE%9D%E5%AE%9D%E7%9B%AE%E5%89%8D%E7%8A%B6%E6%80%81)
+
+
 # 交流QQ群
 ![774106833](https://github.com/SuperDubbo/JDBABY/blob/master/images/QQ/774106833.png)
 ![59860415](https://github.com/SuperDubbo/JDBABY/blob/master/images/QQ/59860415.png)<br/>
