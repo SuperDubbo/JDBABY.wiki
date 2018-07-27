@@ -12,6 +12,10 @@
 
 [致甲低宝妈们的一封信](https://github.com/SuperDubbo/JDBABY/wiki/%E8%87%B4%E7%94%B2%E4%BD%8E%E5%AE%9D%E5%A6%88%E4%BB%AC%E7%9A%84%E4%B8%80%E5%B0%81%E4%BF%A1%EF%BC%881%EF%BC%89%EF%BC%88%E7%94%B1%E7%83%AD%E5%BF%83%E7%94%B2%E4%BD%8E%E5%A6%88%E5%A6%88%E5%8F%91%E5%87%BA%EF%BC%89)
 
+
+[关于我](https://github.com/SuperDubbo/JDBABY/wiki/%E5%85%B3%E4%BA%8E%E6%88%91%EF%BC%88About-Me%EF%BC%89)
+
+
 # 交流QQ群
 ![774106833](https://github.com/SuperDubbo/JDBABY/blob/master/images/QQ/774106833.png)
 ![59860415](https://github.com/SuperDubbo/JDBABY/blob/master/images/QQ/59860415.png)<br/>
